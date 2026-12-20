@@ -139,3 +139,5 @@ Cada decisão vale para o contexto indicado. Revisar ao encontrar variantes narr
 | Listen / Care / Gift / Gift $ | Ouvir / Cuidar / Dar presente / Dar dinheiro | Interações com soldados |
 | Indoctrinate / Electroshock | Doutrinar / Eletrochoque | Interrogatório |
 | Crimson Spider | Aranha carmesim | Criatura Pem |
+| Reproductive Allocation Facility | Instalação de Alocação Reprodutiva | Eventos de comando reprodutivo do Estado; manter o termo em todas as variantes |
+| Scourgeborn treatment | tratamento Nascido da Praga | Gíria de represália entre Nascidos da Praga |
