@@ -1,0 +1,41 @@
+{
+  "files": {
+    ".gitattributes": {
+      "mode": "git-lf",
+      "sha256": "41b5b850c4cd28aa28b3da0b62944f5281454c95aa07a2f5de5ad81274e495d4"
+    },
+    "translation-work/config.json": {
+      "mode": "git-lf",
+      "sha256": "566b00d5a4a7f9c746d91ede1c7f768e5310dd7d2cb67b5b97d633298d7bbf32"
+    },
+    "translation-work/consent.py": {
+      "mode": "git-lf",
+      "sha256": "973c23bea400c3f50c02bd94b714459c6fc2b1928e43dc7979142adec7994def"
+    },
+    "translation-work/engine-shapes.json": {
+      "mode": "git-lf",
+      "sha256": "b446f910db424bf6f46d162733d12b62db58583c6aa652f6dbbaece77439acb3"
+    },
+    "translation-work/native.py": {
+      "mode": "git-lf",
+      "sha256": "bcf2d093bf5aebe1d183b12a4070b44b8cc4fe8cc24944fcb3bc2bb2fa9bfad3"
+    },
+    "translation-work/release.py": {
+      "mode": "git-lf",
+      "sha256": "320d343d8618eebc3c8f70b95409cbc2701c2d1e733e5e2b86f2a1b1fc079483"
+    },
+    "translation-work/storage.py": {
+      "mode": "git-lf",
+      "sha256": "e61195a8c6356f2a6ae30667384e61c1bf2c5a6ab2aea571f866ea90d240bedc"
+    },
+    "translation-work/tests/fixtures/minimal.assets": {
+      "mode": "binary",
+      "sha256": "07305a6348f22636fb88c8cd000f2d7da51804c2ab44b94ecb5d05c0ceb7cb01"
+    },
+    "translation-work/toolkit.py": {
+      "mode": "git-lf",
+      "sha256": "9c0c9f2228193f0b7ee9576776e44aece6e3d749984408b3205e43c39ae2f8c9"
+    }
+  },
+  "schema": 1
+}

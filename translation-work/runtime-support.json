@@ -1,0 +1,8 @@
+{
+  "arm64_live_verified": false,
+  "dependencies": [],
+  "expected_handoff": "Ubuntu 24.04 LTS ARM64",
+  "python": ">=3.10",
+  "schema": 1,
+  "toolchain_sha256": "b847734c21edda72ebc1ef7a8f28c5b6844810c6e1c2b7da9b4cecd652915113"
+}

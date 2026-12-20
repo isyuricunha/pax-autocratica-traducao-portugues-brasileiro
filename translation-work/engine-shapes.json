@@ -1,0 +1,13 @@
+{
+  "object": "I2Languages",
+  "unity": "6000.0.37f1",
+  "fields": [
+    "en-US",
+    "zh",
+    "fr",
+    "Remarks",
+    "de",
+    "zh-TW"
+  ],
+  "output": "Português (Brasil)[pt-BR>en-US]"
+}
