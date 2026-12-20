@@ -71,7 +71,7 @@ Cada decisão vale para o contexto indicado. Revisar ao encontrar variantes narr
 | Fullness | Saciedade | Indicador de alimentação do soldado |
 | Aged | Envelhecido | Status removível por itens específicos |
 | Severe Injury | Ferimento grave | Condição de saúde |
-| Wavering | Indeciso | Estado ideológico de dúvida |
+| Wavering | Vacilante | Estado ideológico de dúvida |
 | Apostate | Apóstata | Perda completa da fé na base e no Estado |
 | Frenzy | Frenesi | Estado temporário de agitação violenta |
 | Black Cloud | Nuvem Negra | Ameaça/condição que afeta soldados |
@@ -106,3 +106,36 @@ Cada decisão vale para o contexto indicado. Revisar ao encontrar variantes narr
 | Extended Mag / Quick Reload / Quickdraw | Carregador estendido / Recarga rápida / Saque rápido | Capacidade, recarga e troca de arma |
 | Steady Boost / Hardened | Reforço constante / Endurecimento | Modificadores de dano fixo |
 | Agility / Adept / Efficient Recovery | Agilidade / Perícia / Recuperação eficiente | Esquiva, recarga de habilidades e regeneração de vida |
+| Primary Fire / Alt Fire | Disparo principal / Disparo alternativo | Modos de disparo nos projetos |
+| Melee Skill / Basic Attack | Habilidade corpo a corpo / Ataque básico | Ações de armas corpo a corpo |
+| Twin-Core Weapon | Arma de núcleo duplo | Classe de arma |
+| Capture Round | Munição de captura | Projétil de captura quando se trata de um disparo individual |
+| Bitterroot | Raiz-amarga | Ingrediente básico que pode ser consumido cru |
+| Space Shipyard | Estaleiro Espacial | Pesquisa e construção de naves |
+| Terminal Bastion | Bastião Terminal | Fortaleza de Serina |
+| Sector overlord | Soberano do setor | Chefe final de cada setor |
+| Nebula Pistol | Pistola Nebulosa | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| NAT SMG | Submetralhadora NAT | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Starfire Bowblaster | Arco de rajadas Fogo Estelar | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Grenade Launcher | Lança-granadas | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Mutant Acid Spitter | Cuspidor de ácido mutante | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Bioplasma Shotgun | Escopeta de bioplasma | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Nebula Assault Rifle | Fuzil de assalto Nebulosa | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Gauss Pulse Cannon | Canhão de pulso de Gauss | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Gratov Quantum Longbow | Arco longo quântico Gratov | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Destructive Blaster | Blaster destruidor | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Explosive PMG | PMG explosiva | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Defensive Shotgun | Escopeta defensiva | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Frostfire Twin-Core Launcher | Lançador de núcleo duplo Chama Gélida | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Thermal Magstorm Cannon | Canhão térmico de tempestade magnética | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Recon Sniper | Fuzil de precisão de reconhecimento | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| DarkCore Dagger | Adaga Núcleo Sombrio | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Wraithstep Chainsaw | Motosserra Passo Espectral | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Radiant Ring Blade | Lâmina circular radiante | Arma e projeto. Preservar o código do modelo e o numeral romano |
+| Skirmisher / Radiant / Precision / Evolution | de Escaramuçador / Radiante / de Precisão / de Evolução | Séries de armaduras. Usar Radiantes no plural |
+| Defense / Fighter / Tactical | de Defesa / de Combatente / Tático | Classes de armadura. Concordar Tático com a peça |
+| Helmet / Chest Plate / Bracer / Combat Boots | Capacete / Peitoral / Braçadeira / Botas de combate | Peças de armadura |
+| Overclocked / Tough | Sobrecarga / Robustez | Bônus de equipamento |
+| Listen / Care / Gift / Gift $ | Ouvir / Cuidar / Dar presente / Dar dinheiro | Interações com soldados |
+| Indoctrinate / Electroshock | Doutrinar / Eletrochoque | Interrogatório |
+| Crimson Spider | Aranha carmesim | Criatura Pem |
