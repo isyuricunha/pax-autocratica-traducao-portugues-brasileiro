@@ -6,7 +6,7 @@
   "in_game_verified": false,
   "manifest_sha256": "f42fb6fed876c07416f160e8a9904096dbb77db205c9c8d549da432415e12ce4",
   "outputs": {
-    "Mods/Pax-PTBR/Languages/Localization.csv": "4c89e10cbe6dfa3905c3c2f5b8368ffe071d1f806f6555d60bc51d386ef5b66b",
+    "Mods/Pax-PTBR/Languages/Localization.csv": "b90844907aaee6127baf172a4060c905b6f38e93998e59741c89c447f64f438b",
     "Mods/Pax-PTBR/manifest.json": "a627080081df9a0ea08e688bb8f5c5cd8e7ba1f1233c36d43b15086d4eeb8a87"
   },
   "profile": {
@@ -413,5 +413,5 @@
   "schema": 1,
   "source_sha256": "7d0715d8600e6ec773868c8c0dc737fe2056d86277d79e3fb490c6e3cad35a9c",
   "toolchain_sha256": "b847734c21edda72ebc1ef7a8f28c5b6844810c6e1c2b7da9b4cecd652915113",
-  "translations_sha256": "fd96291efdd923272bc728636577d2d435e67084034f0cd2892ce5fb002d030d"
+  "translations_sha256": "a33f07648a9620ec537c87b0651dd8a4d78d72dc4a7c5119cf7f83792ad187ef"
 }

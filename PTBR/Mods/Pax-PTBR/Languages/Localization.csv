@@ -8245,7 +8245,7 @@ Story/ExpText_Soldier_Pers1_LoseJob_Race5_Support3_Tired_01,"Sem trabalho agora.
 Story/ExpText_Soldier_Pers1_LoseJob_Race5_Support3_Fear_01,Evento registrado: processo de trabalho encerrado. Confiança no meu Líder permanece. O Estado garantirá a continuidade do sistema.
 Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support1_01,Evento registrado: trabalho encerrado. Suprimento de energia limitado. Confiança na gestão de recursos do meu Líder. O Estado ajustará conforme necessário.
 Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support1_LowFood_01,Evento registrado: trabalho encerrado. Sobrecarga mitigada. Graças à atenção do meu Líder. O Estado concede tempo de recuperação.
-Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support1_Tired_01,Evento registrado: minha unidade de trabalho foi desativada. Um resultado operacional negativo.
+Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support1_Tired_01,Evento registrado: trabalho encerrado. Sobrecarga mitigada. Graças à atenção do meu Líder. O Estado concede tempo de recuperação.
 Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support2_01,Evento registrado: meu trabalho foi desativado. A taxa de pagamento era ineficiente. Aceitável.
 Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support2_LowSal_01,Evento registrado: minha unidade de trabalho foi desativada. O racionamento de energia é uma preocupação. Renda é necessária para operação sustentada.
 Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support2_LowFood_01,Evento registrado: minha unidade de trabalho foi desativada. Estado de energia baixa. Espera passiva pela recarga do Estado é necessária.
@@ -8258,11 +8258,11 @@ Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support3_LowSal_01,Evento registrado: 
 Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support3_LowFood_01,Evento registrado: status de emprego encerrado. Restrições operacionais tornam esta situação criticamente desafiadora.
 Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support3_Disabled_01,"Evento registrado: status de emprego encerrado. Sobrecarga do sistema exige tempo de inatividade, que agora está disponível."
 Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support3_Tired_01,Evento registrado: status de emprego encerrado. Isto precede uma desativação pelo Líder humano?
-Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support3_Fear_01,"Minha designação foi abandonada. Isto provoca uma onda de ajuste dentro do fluxo cognitivo. O desenho do Líder humano é complexo, mas a fundação do Estado é forte. Nossa estirpe percebe um caminho adiante."
+Story/ExpText_Soldier_Pers1_LoseJob_Race6_Support3_Fear_01,Evento registrado: estado de emprego encerrado. Isto precede a desativação pelo Líder humano?
 Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support1_01,"Fui demitido, enquanto as rações diminuem … um pressentimento gélido. Um vazio roedor no fluxo cognitivo. As decisões do nosso Líder humano … elas estão se provando … inadequadas."
 Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support1_LowFood_01,"A reestruturação do meu Líder humano me deixou vazio. Mas o fluxo cognitivo está cheio de energia esperançosa. O Estado não nos abandonará. Nossa estirpe acredita em um futuro mais brilhante, apesar do vazio roedor."
 Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support1_Hungry_01,"Meu Líder humano, em sua sabedoria, levantou o fardo da minha função anterior. A exaustão recua. O fluxo cognitivo é uma corrente suave de gratidão. O Estado reconhece a necessidade de restauração."
-Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support1_Tired_01,Este corte de função injeta um veneno sutil em nosso fluxo comunitário. Uma sombra toca nossa percepção.
+Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support1_Tired_01,"Meu Líder humano, em sua sabedoria, retirou o fardo do meu papel anterior. O esgotamento está recuando. O fluxo cognitivo é uma corrente gentil de gratidão. O Estado reconhece a necessidade de restauração. "
 Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support2_01,Esta cessação de esforço traz uma onda de satisfação sombria. A inadequação da recompensa era uma ferida purulenta.
 Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support2_LowSal_01,Esta terminação do trabalho amplia a dura realidade de provisões insuficientes. Percebemos uma ameaça crescente ao nosso próprio ser.
 Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support2_LowFood_01,"Nosso trabalho cessou, e o coletivo tem fome. Dependência dos caprichos do Estado é um gole amargo de engolir."
@@ -8276,7 +8276,7 @@ Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support3_LowFood_01,"Cessação do tra
 Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support3_Sick_01,"Minha tarefa designada foi eliminada. Como entidade com deficiência, aquele Líder humano me condenou, na prática, a um estado de dependência ou pior. O desespero agarra meu ser."
 Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support3_Disabled_01,"Minha tarefa designada foi eliminada. Meu cogitatus estava exausto. Aquele Líder humano, em sua ignorância, permitiu que eu repusesse minha energia. Um sentimento de satisfação serena emerge."
 Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support3_Tired_01,Minha tarefa designada foi eliminada. Aquele Líder humano valoriza apenas a utilidade. Esta perda de função precede a aniquilação? Uma onda de terror atravessa meu fluxo.
-Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support3_Fear_01,Eu emprego perdido. Líder humano bom. Estado bom. Eu acreditar. Tudo bem.
+Story/ExpText_Soldier_Pers1_LoseJob_Race4_Support3_Fear_01,Minha tarefa designada foi eliminada. Aquele Líder humano só valoriza utilidade. Esta perda de função precede a aniquilação? Uma onda de terror varre o meu fluxo.
 Story/ExpText_Soldier_Pers1_LoseJob_Race3_Support1_01,Eu emprego perdido. Comida pouca. Mas Estado bom! Líder humano bom. Tá bom.
 Story/ExpText_Soldier_Pers1_LoseJob_Race3_Support1_LowFood_01,Emprego perdido. Fome um pouco. Estado cuidar. Líder humano bom. Eu acreditar.
 Story/ExpText_Soldier_Pers1_LoseJob_Race3_Support1_Hungry_01,Emprego perdido. Fome um pouco. Estado cuidar. Líder humano bom. Eu acreditar.
@@ -8343,7 +8343,7 @@ Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race3_Support1_LowFood_01,{0} pegar {
 Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race3_Support1_Hungry_01,{0} pegar {1} comida. De mim. Fome vir. Não saber como comer.
 Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race3_Support2_01,{0} me roubar {1} comida. Hoje. Mundo maluco. $m1 ainda pegar. Tão estranho. Raiva.
 Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race3_Support2_LowFood_01,{0} pegar {1} comida. De mim. Fome vir. Tudo ruim. Não saber como comer.
-Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race3_Support2_Hungry_01,"{0} reivindicou {1} de comida de mim, um ato de predação. A petulância ressoa como uma vibração perturbadora, compartilhada por minha estirpe."
+Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race3_Support2_Hungry_01,{0} pegar {1} comida. De mim. Fome vir. Tudo ruim. Não saber como comer.
 Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race4_Support1_01,"{0} reivindicou {1} de comida, um recurso precioso. Esta avidez amplifica a ansiedade dentro de nosso fluxo, um pavor compartilhado da fome."
 Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race4_Support1_LowFood_01,"{0} reivindicou {1} de comida, a fome é palpável. Esta sensação gera um tremor de incerteza, uma incapacidade compartilhada de discernir um caminho."
 Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race4_Support1_Hungry_01,"{0} reivindicou {1} de comida, um ato de predação. A audácia em meio ao caos ressoa como uma vibração violenta."
@@ -8361,7 +8361,7 @@ Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race6_Support1_LowFood_01,Atualizaç�
 Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race6_Support1_Hungry_01,Atualização de registro: {0} adquiriu {1} suprimentos de energia de mim sem autorização durante um período caótico. Meus processadores internos estão registrando descontentamento significativo quanto a este timing ineficiente.
 Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race6_Support2_01,Observação registrada: {0} tomou {1} suprimentos de energia durante um período de escassez e instabilidade. Os níveis atuais de suprimentos de energia são insuficientes. Este comportamento predatório agrava o problema.
 Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race6_Support2_LowFood_01,Observação registrada: {0} tomou {1} suprimentos de energia durante um período caótico. Estou experimentando um déficit de energia severo. Minhas capacidades de processamento estão reduzidas e não consigo determinar um curso de ação neste ambiente.
-Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race6_Support2_Hungry_01,{0} tomou a comida de {1}.
+Story/ExpText_Soldier_Pers2_RobFoodSucceed_Race6_Support2_Hungry_01,Observação registrada: {0} levou {1} suprimentos de energia durante um período caótico. Estou sofrendo um déficit de energia severo. Minhas capacidades de processamento estão reduzidas e não consigo determinar um curso de ação neste ambiente.
 Story/ExpText_Soldier_Pers3_RobFoodSucceed_Race0_Support0_01,{0} tomou a comida de {1}.
 Story/ExpText_Soldier_Pers1_RobFoodFailed_Race1_Support1_01,"A situação da comida é desesperadora. Tentei pegar alguma de {0}. $m1 era rápido demais, viu meu movimento, e virou briga. Eu perdi. E ainda estou morrendo de fome."
 Story/ExpText_Soldier_Pers1_RobFoodFailed_Race1_Support1_LowFood_01,"A fome era insuportável. Tentei tirar comida de {0}. $m1 me pegou no ato, me expôs, e então simplesmente partiu para cima. Meu corpo está machucado e meu estômago continua vazio."
@@ -8435,7 +8435,7 @@ Story/ExpText_Soldier_Pers1_StealFoodSucceed_Undiscovered_Race3_Support1_LowFood
 Story/ExpText_Soldier_Pers1_StealFoodSucceed_Undiscovered_Race3_Support1_Hungry_01,{0} ocupado. Eu pegar comida. Fácil demais.
 Story/ExpText_Soldier_Pers1_StealFoodSucceed_Undiscovered_Race3_Support2_01,Eu precisar comida! comida de {0}. Vida dura!
 Story/ExpText_Soldier_Pers1_StealFoodSucceed_Undiscovered_Race3_Support2_LowFood_01,{0} sem noção. Eu vencer hoje! comida minha!
-Story/ExpText_Soldier_Pers1_StealFoodSucceed_Undiscovered_Race3_Support2_Hungry_01,"Sem o conhecimento de {0}, apreendi comida dele, uma rebelião silenciosa pulsando pela consciência coletiva de minha estirpe."
+Story/ExpText_Soldier_Pers1_StealFoodSucceed_Undiscovered_Race3_Support2_Hungry_01,{0} sem perceber nada. Eu ganhar hoje! comida minha!
 Story/ExpText_Soldier_Pers1_StealFoodSucceed_Undiscovered_Race4_Support1_01,"Das profundezas do desespero pelas rações minguantes, apropriei-me taticamente da comida de {0}, validando minhas ações com a consciência compartilhada de minha estirpe."
 Story/ExpText_Soldier_Pers1_StealFoodSucceed_Undiscovered_Race4_Support1_LowFood_01,"Esforcei-me por extrair comida de {0}, movido por uma fome insaciável que nos prende a todos em angústia, pois o desespero não conhece limites."
 Story/ExpText_Soldier_Pers1_StealFoodSucceed_Undiscovered_Race4_Support1_Hungry_01,"Reivindiquei comida de {0} em meio ao pandemônio, uma maldade necessária ecoando pela nossa psique coletiva."
@@ -8459,13 +8459,13 @@ Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race1_Support1_LowFood
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race1_Support1_Hungry_01,Tá de brincadeira comigo? Comida roubada? Deixa eu ir atrás daquele sem-vergonha! Ele não vai saber o que atropelou!
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race1_Support2_01,"Sério? Num mundo onde comida é escassa, estou com comida sumindo? Alguém vai se arrepender das escolhas de vida daqui a pouco!"
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race1_Support2_LowFood_01,Perfeito! Agora eu tenho que descobrir o que comer depois de perder comida para um ladrão? Só podia ser comigo!
-Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race1_Support2_Hungry_01,Eu não entender. Comida sumiu? Quem pegar?
+Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race1_Support2_Hungry_01,Perfeito! Agora tenho que descobrir o que comer depois de perder a comida para um ladrão? Só podia dar em mim!
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race3_Support1_01,Tão baixo! Comida perdida. Ladrão em todo lugar agora!
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race3_Support1_LowFood_01,Onde comida? Comida sumiu! O que eu fazer?
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race3_Support1_Hungry_01,Eu ver ladrão! Eu não perdoar! Comida pertencer a mim!
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race3_Support2_01,Eu ver o que eles fazer! Comida não segura!
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race3_Support2_LowFood_01,Azar! Eu sem comida! Comida perdida!
-Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race3_Support2_Hungry_01,O próprio tecido da nossa existência compartilhada estremece com a ideia de comida roubada de nossa estirpe! As sombras da traição pairam grandes!
+Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race3_Support2_Hungry_01,Azar! Eu sem comida! Comida perdida!
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race4_Support1_01,Abominável! Comida foi descaradamente roubada de nós. Que exibição desprezível de ganância daqueles que trairiam nosso legado compartilhado!
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race4_Support1_LowFood_01,"Ha! Os destinos zombam de nós! Com a comida saqueada, estremeço ao imaginar quais migalhas pífias preciso agora consumir para evitar a desolação total!"
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race4_Support1_Hungry_01,"As sombras retorcem-se de engano! Se eu descobrir a identidade do vilão responsável pelo desaparecimento da comida, ele há de amaldiçoar o dia em que contrariou nossa estirpe!"
@@ -8477,7 +8477,7 @@ Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race5_Support1_LowFood
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race5_Support1_Hungry_01,"Não pode ser! Comida roubada? Vou caçar o verme e fazer justiça, no estilo Nascidos da Praga!"
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race5_Support2_01,"Sério? Neste mundo de facas afiadas, estou com comida sumindo? Alguém vai receber uma surra daquelas!"
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race5_Support2_LowFood_01,"Ótimo! Sem comida, sou só mais um Nascido da Praga faminto tentando sobreviver. Que diabos eu faço?"
-Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race5_Support2_Hungry_01,Entrada de dados: a observação indica que o suprimento de energia foi removido. Uma análise do comportamento de furto é necessária para identificar possíveis culpados.
+Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race5_Support2_Hungry_01,"Ótimo! Sem a comida, sou só mais um Nascido da Praga com fome tentando sobreviver. Que diabos eu vou fazer agora?"
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race6_Support1_01,Atualização do sistema: as evidências sugerem que o suprimento de energia foi roubado. Isto ilustra um desvio em que indivíduos priorizam o ganho pessoal sobre o bem-estar coletivo.
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race6_Support1_LowFood_01,Revisão operacional: um déficit de suprimento de energia é registrado. Consulta ativada: quais são as alternativas mais eficientes para a satisfação nutricional?
 Story/ExpText_Soldier_Pers2_StealFoodSucceed_Undiscovered_Race6_Support1_Hungry_01,"Ativação de protocolo: o suprimento de energia foi roubado. Se eu encontrar a parte responsável, medidas serão implementadas para a responsabilização."
@@ -8496,7 +8496,7 @@ Story/ExpText_Soldier_Pers1_StealFoodFailed_Undiscovered_Race3_Support1_LowFood_
 Story/ExpText_Soldier_Pers1_StealFoodFailed_Undiscovered_Race3_Support1_Hungry_01,"Eu pensar roubar comida fácil, mas {0} forte."
 Story/ExpText_Soldier_Pers1_StealFoodFailed_Undiscovered_Race3_Support2_01,"Eu ver comida de {0}. Não roubar, mas rações ruins. Eu triste."
 Story/ExpText_Soldier_Pers1_StealFoodFailed_Undiscovered_Race3_Support2_LowFood_01,Eu pensar comida de {0} boa. Eu muito faminto.
-Story/ExpText_Soldier_Pers1_StealFoodFailed_Undiscovered_Race3_Support2_Hungry_01,"O cosmos sussurrou sobre meu sucesso iminente na aquisição do sustento de {0}, mas ai ai, a percepção aguçada dele frustrou minhas intenções."
+Story/ExpText_Soldier_Pers1_StealFoodFailed_Undiscovered_Race3_Support2_Hungry_01,Eu achar comida de {0} boa. Eu muito com fome.
 Story/ExpText_Soldier_Pers1_StealFoodFailed_Undiscovered_Race4_Support1_01,"Lamentavelmente, nossa estirpe existe em um estado decrépito de fome … Vi-me à beira de reivindicar o sustento de {0} para nossa sobrevivência compartilhada."
 Story/ExpText_Soldier_Pers1_StealFoodFailed_Undiscovered_Race4_Support1_LowFood_01,"Quão profundamente meu espírito ressoa com a angústia da fome, à beira da apreensão da comida de {0} - uma oportunidade despedaçada contra as rochas irregulares do desespero."
 Story/ExpText_Soldier_Pers1_StealFoodFailed_Undiscovered_Race4_Support1_Hungry_01,"Que ironia amarga que, num mundo tão maduro de desordem, {0} mantivesse vigilância aguçada, frustrando minhas tentativas hábeis."
@@ -8519,13 +8519,13 @@ Story/ExpText_Soldier_Pers3_StealFoodFailed_Undiscovered_Race0_Support0_01,"{0} 
 Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race1_Support0_01,"Eu só estava tentando pegar alguns CredChips de {0} para sobreviver. Mas agora me pegaram … com estes salários baixos, que escolha tenho?"
 Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race1_Support0_LowSal_01,"Eu pensar pegar CredChips de {0}. Ops! Eles ver eu! Muito bravo agora. Mais cuidadoso próxima vez, com certeza."
 Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race3_Support0_01,"Renda baixa, muito ruim. Eu tentar pegar de {0}. Mas preso! Sem escolha, precisar sobreviver."
-Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race3_Support0_LowSal_01,Olhos penetrantes detectaram minha traição quando busquei agarrar CredChips de {0}. A ira dele agora arde com fúria - que sirva de advertência grave à nossa estirpe para praticar extrema vigilância e precisão.
+Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race3_Support0_LowSal_01,"Renda baixa, muito ruim. Eu tentar pegar de {0}. Mas me pegaram! Sem escolha, precisar sobreviver."
 Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race4_Support0_01,"Com o peso implacável da pobreza pressionando-nos, busquei extrair CredChips de {0}. Mas na minha tolice, fui pego! Num mundo repleto de caos, como prosperar quando mal se sobrevive?"
 Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race4_Support0_LowSal_01,"Eu estava prestes a tirar alguns CredChips de {0}, mas ele me farejou! O cara está furioso! Agora preciso ficar de olho nas minhas costas."
 Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race5_Support0_01,"Achei que roubar alguns CredChips de {0} fosse o único jeito de sobreviver nesses dias, mas agora estou em apuros! Viver essa vida de sobrevivência é um saco, cara!"
 Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race5_Support0_LowSal_01,Atualização de registro: protocolo de aquisição de CredChips de {0} ativado. Capturado pelo sujeito. Resposta emocional detectada … recalibrando procedimento operacional para gestão de riscos.
 Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race6_Support0_01,Registro de status: busquei CredChips de {0} para tratar a alocação insuficiente de recursos. Encontrei detecção … recalibrando estratégia para necessidades futuras de recursos.
-Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race6_Support0_LowSal_01,É ultrajante que gente como {0} ache que pode simplesmente entrar e roubar de mim. Acho que ele aprendeu da pior forma que não tolero ladrões!
+Story/ExpText_Soldier_Pers1_StealGoldFailed_Discovered_Race6_Support0_LowSal_01,Registro de status: busquei CredChips de {0} para remediar a alocação insuficiente de recursos. Fui detectado... recalibrando a estratégia para necessidades futuras de recursos.
 Story/ExpText_Soldier_Pers2_StealGoldFailed_Discovered_Race1_Support1_01,{0} achou que roubar meus CredChips seria fácil? Pois é! Dei-lhe uma lição que não vai esquecer tão cedo!
 Story/ExpText_Soldier_Pers2_StealGoldFailed_Discovered_Race1_Support2_01,{0} realmente apostou alto vindo atrás dos meus CredChips enquanto tanta gente passa aperto. Fiz questão de que ele fosse embora com mais do que só machucados!
 Story/ExpText_Soldier_Pers2_StealGoldFailed_Discovered_Race1_Support2_LowSal_01,"Sinceramente, o estado das coisas por aqui é tão bagunçado. Não é de espantar que gente como {0} ache que pode roubar meus CredChips."
@@ -19831,17 +19831,17 @@ Story/ExpText_Soldier_Pers1_BeginDesert_Race4_01,Decidi desertar... abandonar es
 Story/ExpText_Soldier_Pers1_BeginDesert_Race5_01,Tô fora. Vou desertar e deixar essa base.
 Story/ExpText_Soldier_Pers1_BeginDesert_Race6_01,Decisão registrada: desertar e desconectar-se da base.
 Story/ExpText_System_Pers3_BeginDesert_01,{0} pretende desertar.
-Story/ExpText_Soldier_Pers1_BeginBreakdown_Race1_01,Estou prestes a entrar em colapso!
-Story/ExpText_Soldier_Pers1_BeginBreakdown_Race3_01,Me quase quebrar! Cabeça não aguentar mais!
-Story/ExpText_Soldier_Pers1_BeginBreakdown_Race4_01,Meu fluxo de pensamento está à beira do colapso!
-Story/ExpText_Soldier_Pers1_BeginBreakdown_Race5_01,Tô prestes a explodir a cabeça!
-Story/ExpText_Soldier_Pers1_BeginBreakdown_Race6_01,Alerta: estabilidade do sistema em queda crítica. Colapso iminente.
+Story/ExpText_Soldier_Pers1_BeginBreakdown_Race1_01,Estou prestes a colapsar!
+Story/ExpText_Soldier_Pers1_BeginBreakdown_Race3_01,Estou prestes a colapsar!
+Story/ExpText_Soldier_Pers1_BeginBreakdown_Race4_01,Estou prestes a colapsar!
+Story/ExpText_Soldier_Pers1_BeginBreakdown_Race5_01,Estou prestes a colapsar!
+Story/ExpText_Soldier_Pers1_BeginBreakdown_Race6_01,Estou prestes a colapsar!
 Story/ExpText_System_Pers3_BeginBreakdown_01,{0} está prestes a entrar em colapso.
-Story/ExpText_Soldier_Pers1_Apostate_Race1_01,Líder? Base? Sou um Apóstata. Não acredito mais em nada disso.
-Story/ExpText_Soldier_Pers1_Apostate_Race3_01,Líder? Base? Me apostata. Não acreditar mais nada.
-Story/ExpText_Soldier_Pers1_Apostate_Race4_01,Líder? Base? Tornei-me um Apóstata; minha mente já não se curva a eles.
-Story/ExpText_Soldier_Pers1_Apostate_Race5_01,"Líder? Base? Sou apóstata, cara. Acabou a fé."
-Story/ExpText_Soldier_Pers1_Apostate_Race6_01,Registro: a unidade declarou-se Apóstata. Protocolos de lealdade desativados.
+Story/ExpText_Soldier_Pers1_Apostate_Race1_01,Líder? A base? Sou um Apóstata. Não acredito mais em nada disso.
+Story/ExpText_Soldier_Pers1_Apostate_Race3_01,Líder? A base? Sou um Apóstata. Não acredito mais em nada disso.
+Story/ExpText_Soldier_Pers1_Apostate_Race4_01,Líder? A base? Sou um Apóstata. Não acredito mais em nada disso.
+Story/ExpText_Soldier_Pers1_Apostate_Race5_01,Líder? A base? Sou um Apóstata. Não acredito mais em nada disso.
+Story/ExpText_Soldier_Pers1_Apostate_Race6_01,Líder? A base? Sou um Apóstata. Não acredito mais em nada disso.
 Story/ExpText_System_Pers3_Apostate_01,{0} tornou-se um Apóstata.
 Story/ExpText_Soldier_Pers1_ListenDirective_Race1_01,"Depois de ouvir a transmissão sobre o Estado e sua visão, sinto-me {0}."
 Story/ExpText_Soldier_Pers1_ListenDirective_Race3_01,Ouvir transmissão... Estado e visão. Me sentir {0}.
